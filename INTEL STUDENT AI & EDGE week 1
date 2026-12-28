@@ -1,0 +1,194 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOPRWblSF3JEb0WO2HW+gSb",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/pravinkumargbt25-design/BIT-OPEN-HIRING-CHALLENGE/blob/main/INTEL%20STUDENT%20AI%20%26%20EDGE%20week%201\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4lJoybP0q0Fk",
+        "outputId": "6d2be68b-6ce4-4dd9-f6f0-19b3eed1e30c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   NVIDIA AI CHALLENGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: PRAVIN KUMAR G\n",
+            "Enter your college name: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: PRAVIN KUMAR G\n",
+            "College: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "Python environment is working!\n",
+            "First baseline program completed successfully.\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   NVIDIA AI CHALLENGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nPython environment is working!\")\n",
+        "print(\"First baseline program completed successfully.\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   INTEL STUDENT AI & EDGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nINTEL STUDENT AI & EDGE - BASELINE PROGRAM\")\n",
+        "print(\"------------------------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"AI & Edge Computing baseline assessment: 4/5\")\n",
+        "print(\"First Intel Student AI & Edge program completed successfully!\")\n",
+        "\n",
+        "print(\"\\n===================================\")\n",
+        "print(\"       WELCOME TO INTEL AI & EDGE\")\n",
+        "print(\"===================================\")"
+      ],
+      "metadata": {
+        "id": "G3wq0yXAx5hD",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "e575a0bb-3de7-4351-b5dd-a2169ff3035c"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   INTEL STUDENT AI & EDGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: PRAVIN KUMAR G\n",
+            "Enter your college name: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: PRAVIN KUMAR G\n",
+            "College: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "INTEL STUDENT AI & EDGE - BASELINE PROGRAM\n",
+            "------------------------------------------\n",
+            "Python environment is working!\n",
+            "AI & Edge Computing baseline assessment: 4/5\n",
+            "First Intel Student AI & Edge program completed successfully!\n",
+            "\n",
+            "===================================\n",
+            "       WELCOME TO INTEL AI & EDGE\n",
+            "===================================\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     IBM CALL FOR CODE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nIBM WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First IBM program completed successfully!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YTHE35VKulB-",
+        "outputId": "1007e4e0-bcee-44eb-e775-327e68264f67"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     IBM CALL FOR CODE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name:  PRAVIN KUMAR G\n",
+            "Enter your college name: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name:  PRAVIN KUMAR G\n",
+            "College: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "IBM WEEK 1 BASELINE PROGRAM\n",
+            "---------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First IBM program completed successfully!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
