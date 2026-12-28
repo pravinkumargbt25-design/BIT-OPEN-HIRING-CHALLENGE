@@ -1,0 +1,132 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNcpvI2tfDUh/SAxyoF9/qH",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/pravinkumargbt25-design/BIT-OPEN-HIRING-CHALLENGE/blob/main/NVIDIA%20AI%20week%201\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4lJoybP0q0Fk",
+        "outputId": "6d2be68b-6ce4-4dd9-f6f0-19b3eed1e30c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   NVIDIA AI CHALLENGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: PRAVIN KUMAR G\n",
+            "Enter your college name: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: PRAVIN KUMAR G\n",
+            "College: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "Python environment is working!\n",
+            "First baseline program completed successfully.\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   NVIDIA AI CHALLENGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nPython environment is working!\")\n",
+        "print(\"First baseline program completed successfully.\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     IBM CALL FOR CODE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nIBM WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First IBM program completed successfully!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YTHE35VKulB-",
+        "outputId": "1007e4e0-bcee-44eb-e775-327e68264f67"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     IBM CALL FOR CODE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name:  PRAVIN KUMAR G\n",
+            "Enter your college name: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name:  PRAVIN KUMAR G\n",
+            "College: BANNARI AMMAN INSTITUTE OF TECHNOLOGY\n",
+            "\n",
+            "IBM WEEK 1 BASELINE PROGRAM\n",
+            "---------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First IBM program completed successfully!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
